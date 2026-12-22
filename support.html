@@ -4,44 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Signal Card Reader: Support</title>
-<style>
-  body { font: 16px/1.55 -apple-system, system-ui, "Segoe UI", sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; color: #1b1d24; }
-  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 1.8rem; }
-  a { color: #1a56db; }
-  @media (prefers-color-scheme: dark) { body { background: #10131c; color: #e6e8ef; } a { color: #9dbbff; } }
-</style>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Signal Card Reader: Support</h1>
-<p>Signal Card Reader reads a Serbian identity card (lična karta) or vehicle registration (saobraćajna dozvola) through a USB smart-card reader, shows the details, and makes a PDF printout.</p>
-
-<h2>What you need</h2>
+<main>
+<header><img src="icon.svg" alt=""><div><h1>Signal Card Reader</h1><p>Reads a Serbian ID card or vehicle registration and makes a PDF.</p></div></header>
+<nav aria-label="Pages"><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+<section>
+<h2>What You Need</h2>
 <ul>
-  <li>An iPhone or iPad with a USB-C port (iOS / iPadOS 16.4 or later), or a Mac.</li>
-  <li>A USB-C smart-card reader that follows the standard CCID class (most "EMV smart card readers" do).</li>
-  <li>A Serbian lična karta or saobraćajna dozvola with a chip.</li>
+  <li>An iPhone or iPad with a USB-C port and iOS or iPadOS 16.4 or later, or a Mac.</li>
+  <li>A USB-C smart-card reader of the standard CCID class. Most readers sold as "EMV smart card reader" are.</li>
+  <li>A Serbian identity card (lična karta) or vehicle registration (saobraćajna dozvola) with a chip.</li>
 </ul>
+</section>
 
-<h2>How to use it</h2>
+<section>
+<h2>How to Use It</h2>
 <ol>
-  <li>Plug the reader into the device and insert the card, chip side up.</li>
-  <li>Open the app. It scans by itself when the reader is connected; you can also tap <em>Scan document</em>.</li>
-  <li>Use <em>Preview</em>, <em>Share</em> or <em>Download</em> for the PDF, or the copy buttons for single fields.</li>
-  <li>Past scans are in the History tab. Swipe a row to delete it.</li>
+  <li>Open Signal and plug the reader in. The scan starts by itself, and you can also tap <strong>Scan Document</strong>.</li>
+  <li>Insert the card with the chip facing up and leave it in until the document is shown.</li>
+  <li><strong>Share</strong>, <strong>Preview</strong> or save the PDF, or copy a single detail such as the JMBG or the plate.</li>
+  <li>Earlier scans are in <strong>History</strong>. Swipe a line to the left to delete it.</li>
 </ol>
-<p>No card at hand? Tap <em>See an example</em> on the first screen to look around with made-up data.</p>
+<p>No card at hand? <strong>See an Example</strong> on the first page opens a document with made-up data.</p>
+</section>
 
-<h2>Troubleshooting</h2>
-<ul>
-  <li><strong>"No reader detected".</strong> Unplug and re-plug the reader. Some readers need a powered USB hub.</li>
-  <li><strong>"No card detected".</strong> Re-insert the card fully, chip side up, then tap Try again.</li>
-  <li><strong>"Card not recognized".</strong> The app supports Serbian lična karta and saobraćajna dozvola only.</li>
-</ul>
+<section>
+<h2>If Something Does Not Work</h2>
+<dl>
+  <dt>The Reader Is Not Found</dt>
+  <dd>Unplug the reader and plug it in again. Some readers need a powered USB hub.</dd>
+  <dt>The Card Is Not Found or Does Not Answer</dt>
+  <dd>Turn it so the chip faces up, push it all the way in, and wipe the chip if it is dirty.</dd>
+  <dt>The Card Is Not Supported</dt>
+  <dd>Signal reads the Serbian lična karta and saobraćajna dozvola only.</dd>
+  <dt>The Scan Stops Halfway</dt>
+  <dd>Leave the card in and the reader plugged in until the document is shown, then try again.</dd>
+</dl>
+</section>
 
-<h2>Privacy</h2>
-<p>Everything stays on your device. See the <a href="privacy.html">privacy policy</a>.</p>
-
+<section>
 <h2>Contact</h2>
-<p><a href="mailto:dusanzk@me.com">dusanzk@me.com</a></p>
+<p>Write to <a href="mailto:dusanzk@me.com">dusanzk@me.com</a>. Please do not send photos or data of real documents.</p>
+</section>
+</main>
 </body>
 </html>
